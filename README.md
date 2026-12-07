@@ -10,9 +10,9 @@ I'm looking for full-time roles starting May 2027 in quality engineering, operat
 - **Automation Testing Intern, Honeywell-Intelligrated:** automated regression tests, cutting manual testing time by 50%
 
 ## Skills
-**Data and tools:** Python, SQL, Excel, Power BI, Tableau, SAP, Statistical Analysis
-**Operations:** Lean manufacturing, Six Sigma, 5S, Kaizen, Root Cause Analysis, Value Stream Mapping, Systems Simulation
-**Engineering software:** AutoCAD MEP, Siemens NX, SolidWorks
+- **Data and tools:** Python, SQL, Excel, Power BI, Tableau, SAP, Statistical Analysis
+- **Operations:** Lean manufacturing, Six Sigma, 5S, Kaizen, Root Cause Analysis, Value Stream Mapping, Systems Simulation
+- **Engineering software:** AutoCAD MEP, Siemens NX, SolidWorks
 
 ## Projects
 - **Osteoradionecrosis Prediction Model:** Python logistic regression classifier, 84.5% accuracy
